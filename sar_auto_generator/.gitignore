@@ -1,0 +1,11 @@
+# Project Specific
+.env
+__pycache__/
+
+# Database & Reports
+data/*.db
+reports/generated_reports/*.txt
+reports/generated_reports/*.pdf
+
+# Python artifacts
+*.pyc

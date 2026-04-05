@@ -1,0 +1,7 @@
+streamlit==1.40.1
+pandas
+groq
+python-dotenv
+matplotlib
+plotly
+fpdf2

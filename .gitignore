@@ -1,0 +1,47 @@
+# Sensitive Information
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Streamlit
+.streamlit/
+
+# Database (Local Storage)
+*.db
+data/*.db
+
+# Generated Reports
+reports/generated_reports/*.txt
+reports/generated_reports/*.pdf
+
+# OS Specific
+.DS_Store
+Thumbs.db
+desktop.ini

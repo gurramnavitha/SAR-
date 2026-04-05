@@ -1,0 +1,6 @@
+transaction_id,customer_id,customer_name,amount,transaction_type,location,timestamp,flag_reason
+TXN001,CUST982,John Doe,950000,Cash Deposit,New York,2023-10-25 10:30:00,unusual high amount
+TXN002,CUST104,Jane Smith,55000,Wire Transfer,Miami,2023-10-26 14:15:00,location anomaly
+TXN003,CUST332,XYZ Corp,12000,Online Transfer,London,2023-10-26 16:45:00,frequent account activity
+TXN004,CUST777,Robert Fox,750000,Cash Deposit,Los Angeles,2023-10-27 09:12:00,dormant account sudden activity
+TXN005,CUST999,Alice Johnson,50000,Cash Deposit,Chicago,2023-10-28 11:20:00,round amount
